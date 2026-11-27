@@ -1,0 +1,1 @@
+# ady-gold-scalper1
